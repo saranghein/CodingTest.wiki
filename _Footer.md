@@ -1,1 +1,1 @@
-[[◀️ | home]]
+[[◀️ back to home| home]] 
