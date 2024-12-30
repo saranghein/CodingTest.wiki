@@ -2,6 +2,7 @@
 ### 개념정리
 
 * [[🧾 DFS/BFS |🧾 DFS/BFS]]<br>
+* [[🧾 BackTracking |🧾 BackTracking ]]<br>
 * [[🧾 DynamicProgramming |🧾 DynamicProgramming]]
 
 ### 문제풀이
@@ -10,6 +11,8 @@
     <summary>프로그래머스</summary>
 
 * [[ [ 프로그래머스 ] #1829 : 카카오 프렌즈 컬러링북 | [ 프로그래머스 ] #1829 : 카카오 프렌즈 컬러링북 ]]<br>
+* [[ [ 프로그래머스 ] #1835 : 단체사진 찍기 | [ 프로그래머스 ] #1835 : 단체사진 찍기 ]]<br>
+
 </details>
 <details>
     <summary>백준</summary>
