@@ -76,5 +76,6 @@ public class Bottomup {
 
 ![https://img1.daumcdn.net/thumb/R1280x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FbPMnE0%2FbtrhVtyolJi%2FEdU4PSE8KnLs0m8BDuHfq0%2Fimg.png](https://github.com/user-attachments/assets/6cb3bbab-d663-4d14-a59a-0bc244a6e920)
 
+* [[ [ 프로그래머스 ] #12900 : 2 x n 타일링 |[ 프로그래머스 ] #12900 : 2 x n 타일링 ]]<br>
 - [N으로 표현](https://school.programmers.co.kr/learn/courses/30/lessons/42895)
 - [정수삼각형](https://school.programmers.co.kr/learn/courses/30/lessons/43105)
