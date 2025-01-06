@@ -5,6 +5,9 @@
 * [[🧾 BackTracking |🧾 BackTracking ]]<br>
 * [[🧾 DynamicProgramming |🧾 DynamicProgramming]]
 
+### MySQL
+* [[🧾 RECURSIVE(재귀 쿼리) |🧾 RECURSIVE(재귀 쿼리)]]<br>
+
 ### 문제풀이
 
 <details>
