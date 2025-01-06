@@ -1,3 +1,3 @@
 
 
-* [입양 시각 구하기(2)](https://school.programmers.co.kr/learn/courses/30/lessons/59413)
+* [[ [ 프로그래머스 ] #59413 : 입양 시각 구하기(2) | [ 프로그래머스 ] #59413: 입양 시각 구하기(2) ]]<br>
