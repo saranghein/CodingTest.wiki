@@ -4,6 +4,7 @@
 * [[🧾 DFS/BFS |🧾 DFS/BFS]]<br>
 * [[🧾 BackTracking |🧾 BackTracking ]]<br>
 * [[🧾 DynamicProgramming |🧾 DynamicProgramming]]
+* [[🧾 Dijkstra Algorithm|🧾 Dijkstra Algorithm]]
 
 ### MySQL
 * [[🧾 RECURSIVE(재귀 쿼리) |🧾 RECURSIVE(재귀 쿼리)]]<br>
