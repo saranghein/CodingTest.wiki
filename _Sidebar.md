@@ -4,6 +4,8 @@
 * [[🧾 DFS/BFS |🧾 DFS/BFS]]<br>
 * [[🧾 BackTracking |🧾 BackTracking ]]
 * [[🧾 DynamicProgramming |🧾 DynamicProgramming]]
+* [[🧾 Dijkstra Algorithm|🧾 Dijkstra Algorithm]]
+
 </details>
 <details>
     <summary>:pen:문제풀이</summary>
