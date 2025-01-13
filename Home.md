@@ -6,6 +6,10 @@
 * [[🧾 DynamicProgramming |🧾 DynamicProgramming]]
 * [[🧾 Dijkstra Algorithm|🧾 Dijkstra Algorithm]]
 
+### 자료구조
+
+* [[🧾 배열 |🧾 배열]]<br>
+
 ### MySQL
 * [[🧾 RECURSIVE(재귀 쿼리) |🧾 RECURSIVE(재귀 쿼리)]]<br>
 
