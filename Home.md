@@ -37,6 +37,11 @@
 
 </details>
 <details>
+    <summary>기타</summary>
+
+* [[ [ 기타 ] #9: 10진수를 2진수로 변환하기 | [ 기타 ] #9: 10진수를 2진수로 변환하기 ]]<br>
+</details>
+<details>
     <summary>백준</summary>
 
 * [[🧾 [백준] |🧾 [백준] ]]<br>
