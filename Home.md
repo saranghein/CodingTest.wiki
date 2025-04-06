@@ -9,7 +9,7 @@
 ### 자료구조
 
 * [[🧾 배열 |🧾 배열]]<br>
-* [[🧾 큐|🧾 큐]]<br>
+* [[🧾 Queue|🧾 Queue]]<br>
 
 ### MySQL
 * [[🧾 RECURSIVE(재귀 쿼리) |🧾 RECURSIVE(재귀 쿼리)]]<br>
