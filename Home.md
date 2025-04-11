@@ -46,6 +46,8 @@
     <summary>etc</summary>
 
 * [[ [ etc ] #9 : 10진수를 2진수로 변환하기 | [ etc ] #9 : 10진수를 2진수로 변환하기 ]]<br>
+* [[ [ etc ] #15 : 요세푸스 문제 | [ etc ] #15 : 요세푸스 문제 ]]<br>
+
 </details>
 <details>
     <summary>백준</summary>
