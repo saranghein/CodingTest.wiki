@@ -43,6 +43,7 @@
 * [[ [ etc ] #9 : 10진수를 2진수로 변환하기 | [ etc ] #9 : 10진수를 2진수로 변환하기 ]]<br>
 * [[ [ etc ] #15 : 요세푸스 문제 | [ etc ] #15 : 요세푸스 문제 ]]<br>
 * [[ [ etc ] #18 : 두 개의 수로 특정값 만들기 | [ etc ] #18 : 두 개의 수로 특정값 만들기 ]]<br>
+* [[ [ LeetCode ] #739 : Daily Temperatures| [ LeetCode ] #739 : Daily Temperatures]]<br>
 
 
 </details>
