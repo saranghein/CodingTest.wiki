@@ -70,6 +70,8 @@
     <summary>LeetCode</summary>
 
 * [[ [ LeetCode ] #739 : Daily Temperatures| [ LeetCode ] #739 : Daily Temperatures]]<br>
+* [[ [ LeetCode ] #785 : Is Graph Bipartite?| [ LeetCode ] #785 : Is Graph Bipartite?]]<br>
+
 
 
 
