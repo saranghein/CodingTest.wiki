@@ -88,3 +88,7 @@ class Solution {
     }
 }
 ```
+
+![Screenshot_20250503_165522_Whale](https://github.com/user-attachments/assets/506c74f8-f077-4208-aa09-e002dfbf6615)
+
+
